@@ -3,7 +3,7 @@ Project Overview
 This project implements an end-to-end model-driven portfolio management workflow for GMF Investments.
 It combines time-series forecasting, Modern Portfolio Theory (MPT), and backtesting to support evidence-based investment decisions.
 
-Assets analyzed:
+Assets analyzed
 
 TSLA – high-growth, high-volatility equity
 
